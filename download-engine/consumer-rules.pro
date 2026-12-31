@@ -1,0 +1,1 @@
+-keep class dev.asfakul.yumedl.engine.** { *; }
